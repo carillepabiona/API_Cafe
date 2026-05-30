@@ -1,0 +1,6 @@
+@API_Cafe_HostAddress = http://localhost:5032
+
+GET {{API_Cafe_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
